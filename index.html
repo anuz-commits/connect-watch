@@ -1,28 +1,131 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171326">
-<title>Please Like, Share &amp; Comment</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(145deg,#101322,#24143b);font-family:system-ui,sans-serif;color:#fff;padding:22px}
-main{width:min(100%,440px);background:#ffffff12;border:1px solid #ffffff25;border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 70px #0006}
-h1{font-size:30px;line-height:1.15;margin:10px 0 12px}
-p{color:#e0dbea;line-height:1.5}
-.btn{display:block;text-decoration:none;color:#171322;background:#fff;padding:18px 20px;border-radius:16px;margin:16px 0;font-weight:750;font-size:18px}
-.primary{background:#ff4b83;color:#fff}
-.small{font-size:13px;color:#c9c3d8}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Please Like, Share & Comment!</title>
+
+  <style>     * { box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+      background: linear-gradient(
+        135deg,
+        #21113f,
+        #51246f 55%,
+        #24133f
+      );
+    }
+
+    .card {
+      width: 100%;
+      max-width: 440px;
+      padding: 38px 26px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 24px;
+      background: rgba(255,255,255,.10);
+      box-shadow: 0 18px 55px rgba(0,0,0,.28);
+      backdrop-filter: blur(12px);
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 7vw, 36px);
+      line-height: 1.15;
+    }
+
+    p {
+      margin: 0 0 28px;
+      color: #eee6f7;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: grid;
+      gap: 14px;
+    }
+
+    a {
+      display: block;
+      padding: 16px 18px;
+      border-radius: 13px;
+      color: #241333;
+      background: white;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+
+    a:hover {
+      transform: translateY(-2px);
+      opacity: .94;
+    }
+
+    a:active {
+      transform: scale(.98);
+    }
+
+    footer {
+      margin-top: 26px;
+      color: #e2d5ee;
+      font-size: 13px;
+    }
+  </style>
 </head>
+
 <body>
-<main>
-<h1>Please Like, Share &amp; Comment!</h1>
-<p>Your support means a lot. Please show your support by engaging with the videos below.</p>
-<a class="btn primary" href="https://www.instagram.com/reel/DhTL2i1A3PV/?cnvx=MWhhcnZuc3BlZThvMw==" target="_blank" rel="noopener">Open Instagram Reel</a>
-<a class="btn" href="https://vt.tiktok.com/ZSGEaje3y/" target="_blank" rel="noopener">Open TikTok Video</a>
-<p class="small">Thank you for your support!</p>
-</main>
+
+  <main class="card">
+
+    <h1>Please Like, Share &amp; Comment!</h1>
+
+    <p>
+      Your support means a lot.
+      Please show your support by engaging
+      with the videos below.
+    </p>
+
+    <div class="links">
+
+      <a
+        href="https://www.instagram.com/reel/DhTL2i1A3PV/?cnvx=MWhhcnZuc3BlZThvMw=="
+        target="_blank"
+        rel="noopener noreferrer">
+        Open Instagram Reel
+      </a>
+
+      <a
+        href="https://vt.tiktok.com/ZSGEaje3y/"
+        target="_blank"
+        rel="noopener noreferrer">
+        Open TikTok Video
+      </a>
+
+      <a
+        href="https://www.facebook.com/share/r/1AYDoMoyti/"
+        target="_blank"
+        rel="noopener noreferrer">
+        Open Reel on Facebook
+      </a>
+
+    </div>
+
+    <footer>
+      Thank you for your support!
+    </footer>
+
+  </main>
+
 </body>
 </html>
